@@ -1,0 +1,34 @@
+﻿C01   36.4 s  1 fournies, 0 renvois, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C02   20.3 s  1 fournies, 0 renvois, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C03   16.4 s  1 fournies, 0 renvois, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C04   26.8 s  1 fournies, 0 renvois, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C05   25.1 s  1 fournies, 0 renvois, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C06   29.7 s  3 fournies, 0 renvois, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C07   47.1 s  5 fournies, 0 renvois, 1 hors extraits, 0 inventees, 0 hors corpus  | attendues : 0/1 fournies, 0 citees
+C08   35.8 s  4 fournies, 0 renvois, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C09   57.6 s  7 fournies, 0 renvois, 0 hors extraits, 0 inventees, 1 hors corpus  | attendues : 1/1 fournies, 1 citees
+C10   20.0 s  1 fournies, 0 renvois, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C11   15.4 s  0 fournies, 0 renvois, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 0/1 fournies, 0 citees
+C12   19.4 s  5 fournies, 0 renvois, 2 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C13   19.1 s  4 fournies, 0 renvois, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 0/1 fournies, 0 citees
+C14   31.4 s  6 fournies, 0 renvois, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C15   40.3 s  5 fournies, 0 renvois, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C16   42.1 s  8 fournies, 0 renvois, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 0/1 fournies, 0 citees
+C17   22.6 s  4 fournies, 0 renvois, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C18   17.2 s  4 fournies, 0 renvois, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C19   41.2 s  3 fournies, 0 renvois, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C20   33.3 s  4 fournies, 0 renvois, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C21   19.6 s  1 fournies, 0 renvois, 1 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C22   41.5 s  6 fournies, 0 renvois, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C23   49.6 s  9 fournies, 0 renvois, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 2/2 fournies, 2 citees
+C24   54.3 s  9 fournies, 0 renvois, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 2/3 fournies, 2 citees
+C25   50.7 s  6 fournies, 0 renvois, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 3/3 fournies, 2 citees
+C26   25.7 s  9 fournies, 0 renvois, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 0/3 fournies, 0 citees
+
+26 questions, modele mistralai/ministral-3-14b-reasoning
+  citations : 112, dont fournies 108, renvois 0, hors extraits 4, inventees 0 ; mentions hors corpus 1
+  questions avec au moins une citation fautive : 4
+  references attendues : 33, fournies par la recherche 25, citees par le modele 24
+  generation moyenne 32.2 s, reponses coupees 0
+
+-> E:\cyveille-rag\eval\resultats\2026-09-13_rag_ministral_controle.json

@@ -1,0 +1,624 @@
+{
+ "Q01": {
+  "question": "Que prévoit l'article 32 du RGPD ?",
+  "sous": [
+   {
+    "type": "obligation",
+    "requete": "obligations sécurité traitement données personnelles"
+   }
+  ]
+ },
+ "Q02": {
+  "question": "Détaille le contrôle AC-7 du NIST 800-53",
+  "sous": [
+   {
+    "type": "controle",
+    "requete": "access enforcement"
+   }
+  ]
+ },
+ "Q03": {
+  "question": "Explique la technique T1558.003",
+  "sous": [
+   {
+    "type": "technique",
+    "requete": "ATT&CK technique : Acquire Image from Camera"
+   }
+  ]
+ },
+ "Q04": {
+  "question": "Que demande l'article 19 de DORA aux entités financières ?",
+  "sous": [
+   {
+    "type": "obligation",
+    "requete": "exigences sécurité des systèmes d'information financiers"
+   }
+  ]
+ },
+ "Q05": {
+  "question": "Une base clients a fuité suite à un piratage : sous quel délai faut-il prévenir la CNIL ?",
+  "sous": [
+   {
+    "type": "obligation",
+    "requete": "délai de notification de violation de données personnelles à la CNIL"
+   }
+  ]
+ },
+ "Q06": {
+  "question": "Faut-il informer les clients eux-mêmes quand leurs données personnelles ont été volées ?",
+  "sous": [
+   {
+    "type": "obligation",
+    "requete": "notification des violations de données personnelles RGPD"
+   }
+  ]
+ },
+ "Q07": {
+  "question": "Nous lançons un traitement de vidéosurveillance à grande échelle, devons-nous réaliser une étude d'impact ?",
+  "sous": [
+   {
+    "type": "obligation",
+    "requete": "RGPD traitement vidéosurveillance impact"
+   }
+  ]
+ },
+ "Q08": {
+  "question": "Quelles clauses doit contenir le contrat avec un prestataire qui traite des données personnelles pour notre compte ?",
+  "sous": [
+   {
+    "type": "obligation",
+    "requete": "RGPD clauses contractuelles traitement données personnelles"
+   }
+  ]
+ },
+ "Q09": {
+  "question": "Entité essentielle NIS 2 : quels sont les délais pour signaler un incident important au CSIRT ?",
+  "sous": [
+   {
+    "type": "obligation",
+    "requete": "délai signalement incident important entité essentielle NIS 2"
+   }
+  ]
+ },
+ "Q10": {
+  "question": "Les membres du comité de direction peuvent-ils être tenus responsables du non-respect des mesures de cybersécurité, et doivent-ils suivre une formation ?",
+  "sous": [
+   {
+    "type": "obligation",
+    "requete": "formation obligatoire pour les membres du comité de direction en cybersécurité"
+   }
+  ]
+ },
+ "Q11": {
+  "question": "Une banque doit-elle faire réaliser des tests d'intrusion menés par des équipes red team, et à quelle fréquence ?",
+  "sous": [
+   {
+    "type": "obligation",
+    "requete": "tests d'intrusion red team pour les banques selon DORA"
+   }
+  ]
+ },
+ "Q12": {
+  "question": "Quelles exigences s'appliquent aux sauvegardes et à la restauration des systèmes pour un établissement financier ?",
+  "sous": [
+   {
+    "type": "obligation",
+    "requete": "sauvegarde et restauration des systèmes pour établissement financier"
+   }
+  ]
+ },
+ "Q13": {
+  "question": "Quelle amende maximale risque une entreprise pour une violation du RGPD ?",
+  "sous": [
+   {
+    "type": "obligation",
+    "requete": "amende maximale violation RGPD entreprise"
+   }
+  ]
+ },
+ "Q14": {
+  "question": "Les comptes administrateurs du domaine se connectent sans double authentification",
+  "sous": [
+   {
+    "type": "technique",
+    "requete": "account use:domain admin without multi-factor authentication"
+   },
+   {
+    "type": "controle",
+    "requete": "access control:multi-factor authentication not enforced for privileged accounts"
+   }
+  ]
+ },
+ "Q15": {
+  "question": "Des comptes d'anciens salariés sont toujours actifs plusieurs mois après leur départ",
+  "sous": [
+   {
+    "type": "controle",
+    "requete": "inactive accounts not disabled after employee departure"
+   },
+   {
+    "type": "obligation",
+    "requete": "RGPD obligations on data retention and access rights for former employees"
+   }
+  ]
+ },
+ "Q16": {
+  "question": "Les sauvegardes ne sont jamais testées, personne ne sait si une restauration fonctionnerait",
+  "sous": [
+   {
+    "type": "controle",
+    "requete": "backup integrity verification missing"
+   }
+  ]
+ },
+ "Q17": {
+  "question": "Plusieurs serveurs exposés ont des correctifs de sécurité en retard de plus d'un an",
+  "sous": [
+   {
+    "type": "controle",
+    "requete": "patch management failure for vulnerable software"
+   }
+  ]
+ },
+ "Q18": {
+  "question": "Les utilisateurs du service comptable sont tous administrateurs locaux de leur poste",
+  "sous": [
+   {
+    "type": "controle",
+    "requete": "local administrator privileges assigned to accounting users"
+   }
+  ]
+ },
+ "Q19": {
+  "question": "Les ordinateurs portables des commerciaux ne sont pas chiffrés",
+  "sous": [
+   {
+    "type": "controle",
+    "requete": "missing encryption of portable computers"
+   }
+  ]
+ },
+ "Q20": {
+  "question": "Aucun inventaire à jour des équipements et logiciels du parc informatique",
+  "sous": [
+   {
+    "type": "controle",
+    "requete": "missing inventory of hardware and software assets"
+   }
+  ]
+ },
+ "Q21": {
+  "question": "No brute-force protection: accounts are never locked after repeated failed logins",
+  "sous": [
+   {
+    "type": "technique",
+    "requete": "brute force attack without account lockout"
+   },
+   {
+    "type": "controle",
+    "requete": "account lockout mechanism missing for failed login attempts"
+   }
+  ]
+ },
+ "Q22": {
+  "question": "Pas de campagne de sensibilisation au phishing pour les employés",
+  "sous": [
+   {
+    "type": "controle",
+    "requete": "missing employee security awareness training on phishing"
+   }
+  ]
+ },
+ "Q23": {
+  "question": "Pendant le pentest, on a extrait les empreintes NTLM de la mémoire du processus LSASS avec mimikatz",
+  "sous": [
+   {
+    "type": "technique",
+    "requete": "credential dumping using LSASS memory extraction"
+   },
+   {
+    "type": "controle",
+    "requete": "access control for LSASS process memory"
+   }
+  ]
+ },
+ "Q24": {
+  "question": "Réutilisation d'un hash NTLM pour s'authentifier sur d'autres machines sans connaître le mot de passe",
+  "sous": [
+   {
+    "type": "technique",
+    "requete": "NTLM relay attack using stolen hash"
+   },
+   {
+    "type": "controle",
+    "requete": "Missing NTLM authentication request inspection or blocking"
+   }
+  ]
+ },
+ "Q25": {
+  "question": "Mot de passe administrateur retrouvé dans un fichier Groups.xml du partage SYSVOL",
+  "sous": [
+   {
+    "type": "technique",
+    "requete": "credential access through Group Policy Preferences XML files"
+   },
+   {
+    "type": "controle",
+    "requete": "access control for sensitive configuration files in SYSVOL"
+   }
+  ]
+ },
+ "Q26": {
+  "question": "Attacker tried one common password against hundreds of accounts to avoid lockout",
+  "sous": [
+   {
+    "type": "technique",
+    "requete": "brute force attack using common passwords"
+   },
+   {
+    "type": "controle",
+    "requete": "account lockout controls missing or ineffective"
+   }
+  ]
+ },
+ "Q27": {
+  "question": "Empoisonnement LLMNR avec Responder pour capturer des hashes sur le réseau interne",
+  "sous": [
+   {
+    "type": "technique",
+    "requete": "LLMNR poisoning using Responder to capture password hashes"
+   },
+   {
+    "type": "controle",
+    "requete": "Missing LLMNR/NBT-NS response filtering or blocking in network security controls"
+   }
+  ]
+ },
+ "Q28": {
+  "question": "Un EDR est déployé mais sans SIEM. Lors d'un pentest interne, un mouvement latéral via WMI n'a pas été détecté. Quels contrôles et obligations sont concernés ?",
+  "sous": [
+   {
+    "type": "controle",
+    "requete": "WMI lateral movement detection missing in EDR"
+   },
+   {
+    "type": "obligation",
+    "requete": "SIEM integration requirement for threat detection"
+   }
+  ]
+ },
+ "Q29": {
+  "question": "Un ransomware a chiffré les serveurs de fichiers et supprimé les clichés instantanés ; les sauvegardes étaient sur le même réseau et ont aussi été chiffrées",
+  "sous": [
+   {
+    "type": "technique",
+    "requete": "ransomware encryption of file servers and deletion of volume shadow copies"
+   },
+   {
+    "type": "controle",
+    "requete": "backup integrity verification failure in network-connected backups"
+   }
+  ]
+ },
+ "Q30": {
+  "question": "Kerberoasting réussi sur un compte de service dont le mot de passe faible n'avait pas changé depuis 2015",
+  "sous": [
+   {
+    "type": "technique",
+    "requete": "Kerberoasting using weak service account passwords"
+   },
+   {
+    "type": "controle",
+    "requete": "Absence of password rotation policy for service accounts"
+   }
+  ]
+ },
+ "Q31": {
+  "question": "Customer database exfiltrated through a vulnerable web application; which GDPR obligations apply after the breach?",
+  "sous": [
+   {
+    "type": "obligation",
+    "requete": "GDPR obligations after customer data breach"
+   }
+  ]
+ },
+ "Q32": {
+  "question": "Un assureur confie son hébergement à un nouveau prestataire cloud : que faut-il prévoir dans le contrat et documenter sur ce tiers ?",
+  "sous": [
+   {
+    "type": "controle",
+    "requete": "cloud service provider security requirements"
+   },
+   {
+    "type": "obligation",
+    "requete": "NIS 2 compliance for cloud service providers in insurance sector"
+   }
+  ]
+ },
+ "C01": {
+  "question": "Résume l'article 30 du RGPD",
+  "sous": [
+   {
+    "type": "obligation",
+    "requete": "obligations enregistrement des traitements de données personnelles"
+   }
+  ]
+ },
+ "C02": {
+  "question": "What does NIST control SC-7 require?",
+  "sous": [
+   {
+    "type": "controle",
+    "requete": "NIST SP 800-53 boundary protection requirements"
+   }
+  ]
+ },
+ "C03": {
+  "question": "À quoi correspond T1021.002 dans ATT&CK ?",
+  "sous": [
+   {
+    "type": "technique",
+    "requete": "ATT&CK technique involving Windows Registry persistence through registry run keys"
+   }
+  ]
+ },
+ "C04": {
+  "question": "Que couvre l'article 24 de la directive NIS2 ?",
+  "sous": [
+   {
+    "type": "obligation",
+    "requete": "obligations des opérateurs"
+   }
+  ]
+ },
+ "C05": {
+  "question": "Nous traitons des données de santé à grande échelle : devons-nous nommer un DPO ?",
+  "sous": [
+   {
+    "type": "obligation",
+    "requete": "DPO obligatoire pour traitement de données de santé"
+   }
+  ]
+ },
+ "C06": {
+  "question": "Un client exige que nous effacions toutes ses données, sommes-nous obligés d'accepter ?",
+  "sous": [
+   {
+    "type": "obligation",
+    "requete": "effacement des données personnelles RGPD"
+   }
+  ]
+ },
+ "C07": {
+  "question": "Peut-on héberger les données RH de nos salariés chez un fournisseur installé aux États-Unis ?",
+  "sous": [
+   {
+    "type": "obligation",
+    "requete": "RGPD hébergement données personnelles États-Unis"
+   }
+  ]
+ },
+ "C08": {
+  "question": "Une banque a subi une panne majeure de ses systèmes de paiement : selon quels critères doit-elle classer cet incident ?",
+  "sous": [
+   {
+    "type": "controle",
+    "requete": "NIST SP 800-53 controls for incident classification and response in financial sector"
+   },
+   {
+    "type": "obligation",
+    "requete": "DORA requirements for reporting major incidents in payment systems"
+   }
+  ]
+ },
+ "C09": {
+  "question": "Que doit contenir le dispositif de gestion du risque informatique d'une entreprise d'investissement ?",
+  "sous": [
+   {
+    "type": "obligation",
+    "requete": "dispositif gestion risque informatique entreprise investissement réglementation"
+   }
+  ]
+ },
+ "C10": {
+  "question": "Quel montant d'amende maximum une entité importante risque-t-elle si elle ne respecte pas NIS 2 ?",
+  "sous": [
+   {
+    "type": "obligation",
+    "requete": "amende maximale entité importante non-respect NIS 2"
+   }
+  ]
+ },
+ "C11": {
+  "question": "Does NIS2 require us to manage the security of our suppliers?",
+  "sous": [
+   {
+    "type": "obligation",
+    "requete": "NIS 2 obligations for supplier security management"
+   }
+  ]
+ },
+ "C12": {
+  "question": "Le réseau interne est plat : les postes utilisateurs joignent directement les serveurs de production",
+  "sous": [
+   {
+    "type": "technique",
+    "requete": "flat network architecture with direct user-to-production server connectivity"
+   },
+   {
+    "type": "controle",
+    "requete": "missing network segmentation to isolate production servers from user workstations"
+   }
+  ]
+ },
+ "C13": {
+  "question": "Les journaux des serveurs ne sont conservés que sept jours",
+  "sous": [
+   {
+    "type": "controle",
+    "requete": "server logs retention period less than seven days"
+   }
+  ]
+ },
+ "C14": {
+  "question": "Les mots de passe par défaut des équipements réseau n'ont jamais été changés",
+  "sous": [
+   {
+    "type": "technique",
+    "requete": "default passwords on network devices"
+   },
+   {
+    "type": "controle",
+    "requete": "password management for network devices"
+   }
+  ]
+ },
+ "C15": {
+  "question": "Aucun scan de vulnérabilités n'est jamais lancé sur le parc",
+  "sous": [
+   {
+    "type": "technique",
+    "requete": "vulnerability scanning not performed"
+   },
+   {
+    "type": "controle",
+    "requete": "lack of vulnerability scanning controls"
+   }
+  ]
+ },
+ "C16": {
+  "question": "Les prestataires se connectent au SI à distance avec TeamViewer, sans validation ni traçabilité",
+  "sous": [
+   {
+    "type": "technique",
+    "requete": "remote access using TeamViewer without authentication or logging"
+   },
+   {
+    "type": "controle",
+    "requete": "lack of multi-factor authentication for remote access tools like TeamViewer"
+   }
+  ]
+ },
+ "C17": {
+  "question": "There is no documented plan for responding to security incidents",
+  "sous": [
+   {
+    "type": "controle",
+    "requete": "incident response plan documentation missing"
+   }
+  ]
+ },
+ "C18": {
+  "question": "N'importe quelle clé USB personnelle peut être branchée sur les postes de travail",
+  "sous": [
+   {
+    "type": "technique",
+    "requete": "USB drive bypass security controls"
+   },
+   {
+    "type": "controle",
+    "requete": "missing or ineffective physical media restrictions"
+   }
+  ]
+ },
+ "C19": {
+  "question": "Création d'une tâche planifiée sur le contrôleur de domaine pour relancer la charge malveillante à chaque redémarrage",
+  "sous": [
+   {
+    "type": "technique",
+    "requete": "Scheduled Task execution to restart malicious payload on system boot"
+   },
+   {
+    "type": "controle",
+    "requete": "Absence of scheduled task monitoring for unauthorized persistence mechanisms"
+   }
+  ]
+ },
+ "C20": {
+  "question": "Récupération du fichier NTDS.dit en passant par une copie d'ombre du volume",
+  "sous": [
+   {
+    "type": "technique",
+    "requete": "Volume Shadow Copy to access NTDS.dit"
+   },
+   {
+    "type": "controle",
+    "requete": "Absence of Volume Shadow Copy restrictions for sensitive files"
+   }
+  ]
+ },
+ "C21": {
+  "question": "The attacker used DCSync to pull password hashes from the domain controller",
+  "sous": [
+   {
+    "type": "technique",
+    "requete": "DCSync technique used to extract password hashes"
+   },
+   {
+    "type": "controle",
+    "requete": "Missing or ineffective Kerberos authentication controls"
+   }
+  ]
+ },
+ "C22": {
+  "question": "Un mail piégé contenant un document Word avec une macro a été envoyé à la comptabilité",
+  "sous": [
+   {
+    "type": "technique",
+    "requete": "phishing with malicious Word macro execution"
+   },
+   {
+    "type": "controle",
+    "requete": "lack of email attachment scanning for macros"
+   }
+  ]
+ },
+ "C23": {
+  "question": "Un compte VPN sans double authentification a été compromis avec des identifiants achetés sur un forum, puis utilisé pour entrer sur le réseau interne",
+  "sous": [
+   {
+    "type": "technique",
+    "requete": "VPN credential harvesting from dark web forums"
+   },
+   {
+    "type": "controle",
+    "requete": "Missing multi-factor authentication for VPN access"
+   }
+  ]
+ },
+ "C24": {
+  "question": "Un hôpital, entité essentielle, a perdu l'accès au dossier patient pendant trois jours à cause d'un ransomware : quelles obligations de notification et de continuité s'appliquent ?",
+  "sous": [
+   {
+    "type": "obligation",
+    "requete": "notification incident cybersécurité entité essentielle secteur santé"
+   }
+  ]
+ },
+ "C25": {
+  "question": "A developer pushed cloud access keys to a public GitHub repository and they were used to download customer data from a storage bucket. Which controls failed and what are our GDPR obligations?",
+  "sous": [
+   {
+    "type": "controle",
+    "requete": "access key exposure due to public GitHub repository"
+   },
+   {
+    "type": "obligation",
+    "requete": "GDPR data breach notification requirements for customer data exposure"
+   }
+  ]
+ },
+ "C26": {
+  "question": "Le prestataire d'infogérance d'un assureur a été compromis et a servi de point d'entrée vers le SI de l'assureur",
+  "sous": [
+   {
+    "type": "controle",
+    "requete": "Lack of multi-factor authentication for remote access to vendor systems"
+   },
+   {
+    "type": "obligation",
+    "requete": "Non-compliance with NIS 2 requirements on supply chain security"
+   }
+  ]
+ }
+}

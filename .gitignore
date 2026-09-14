@@ -1,0 +1,9 @@
+# Régénérés par fetch.py, normalize.py et embed.py
+corpus/raw/
+corpus/*.npy
+corpus/vecteurs.json
+corpus/paragraphes.json
+
+__pycache__/
+*.pyc
+screenshot/

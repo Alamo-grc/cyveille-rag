@@ -1,0 +1,2425 @@
+{
+ "label": "poids_bm25_0",
+ "date": "2026-09-14 02:13",
+ "config": {
+  "questions": "questions.jsonl",
+  "modele": "text-embedding-bge-m3",
+  "k_rrf": 60,
+  "profondeur_fusion": 100,
+  "famille": true,
+  "par_type": false,
+  "reserve": 3,
+  "poids_bm25": 0.0,
+  "decoupage": "mistralai/ministral-3-14b-reasoning",
+  "decoupes": "E:\\cyveille-rag\\eval\\decoupes\\mistralai_ministral_3_14b_reasoning_79e71bb35e.json"
+ },
+ "globales": {
+  "bm25": {
+   "rappel@5": 0.5234375,
+   "rappel@10": 0.5546875,
+   "rappel@20": 0.6380208333333334,
+   "complet@10": 0.53125,
+   "MRR": 0.46715622188484024
+  },
+  "vectoriel": {
+   "rappel@5": 0.6770833333333334,
+   "rappel@10": 0.7708333333333334,
+   "rappel@20": 0.84375,
+   "complet@10": 0.71875,
+   "MRR": 0.6379464285714285
+  },
+  "hybride": {
+   "rappel@5": 0.7864583333333334,
+   "rappel@10": 0.8802083333333334,
+   "rappel@20": 0.921875,
+   "complet@10": 0.84375,
+   "MRR": 0.7311240842490843
+  },
+  "decoupee": {
+   "rappel@5": 0.8411458333333334,
+   "rappel@10": 0.9166666666666666,
+   "rappel@20": 0.9427083333333333,
+   "complet@10": 0.84375,
+   "MRR": 0.8401041666666667
+  },
+  "decoupee_sf": {
+   "rappel@5": 0.8333333333333334,
+   "rappel@10": 0.90625,
+   "rappel@20": 0.9427083333333333,
+   "complet@10": 0.84375,
+   "MRR": 0.7031994047619048
+  }
+ },
+ "questions": [
+  {
+   "id": "Q01",
+   "categorie": "identifiant",
+   "langue": "fr",
+   "groupes": [
+    [
+     "RGPD art. 32"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "obligation",
+     "requete": "obligations sécurité traitement données personnelles"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     1
+    ],
+    "vectoriel": [
+     1
+    ],
+    "hybride": [
+     1
+    ],
+    "decoupee": [
+     1
+    ],
+    "decoupee_sf": [
+     1
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "RGPD art. 32",
+     "RGPD art. 24",
+     "RGPD art. 76",
+     "RGPD art. 10",
+     "RGPD art. 28"
+    ],
+    "vectoriel": [
+     "RGPD art. 32",
+     "RGPD art. 42",
+     "RGPD art. 23",
+     "RGPD art. 57",
+     "RGPD art. 22"
+    ],
+    "hybride": [
+     "RGPD art. 32",
+     "RGPD art. 22",
+     "RGPD art. 28",
+     "RGPD art. 30",
+     "RGPD art. 24"
+    ],
+    "decoupee": [
+     "RGPD art. 32",
+     "RGPD art. 24",
+     "RGPD art. 30",
+     "RGPD art. 90",
+     "RGPD art. 9"
+    ],
+    "decoupee_sf": [
+     "RGPD art. 32",
+     "RGPD art. 24",
+     "RGPD art. 30",
+     "RGPD art. 90",
+     "RGPD art. 9"
+    ]
+   }
+  },
+  {
+   "id": "Q02",
+   "categorie": "identifiant",
+   "langue": "fr",
+   "groupes": [
+    [
+     "AC-7"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "controle",
+     "requete": "access enforcement"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     1
+    ],
+    "vectoriel": [
+     null
+    ],
+    "hybride": [
+     1
+    ],
+    "decoupee": [
+     1
+    ],
+    "decoupee_sf": [
+     1
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "AC-7",
+     "IA-8.2",
+     "PL-10",
+     "SC-12.3",
+     "SC-12.2"
+    ],
+    "vectoriel": [
+     "SC-12.3",
+     "AC-17.1",
+     "AC-5",
+     "AC-2.4",
+     "AC-8"
+    ],
+    "hybride": [
+     "AC-7",
+     "SC-12.3",
+     "SC-12.2",
+     "AC-17.1",
+     "RGPD art. 63"
+    ],
+    "decoupee": [
+     "AC-7",
+     "AC-3.3",
+     "AC-3.15",
+     "AC-3",
+     "AC-3.13"
+    ],
+    "decoupee_sf": [
+     "AC-7",
+     "AC-3.3",
+     "AC-3.15",
+     "AC-3",
+     "T1546.008"
+    ]
+   }
+  },
+  {
+   "id": "Q03",
+   "categorie": "identifiant",
+   "langue": "fr",
+   "groupes": [
+    [
+     "T1558.003"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "technique",
+     "requete": "ATT&CK technique : Acquire Image from Camera"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     1
+    ],
+    "vectoriel": [
+     null
+    ],
+    "hybride": [
+     1
+    ],
+    "decoupee": [
+     1
+    ],
+    "decoupee_sf": [
+     1
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "T1558.003",
+     "RGPD art. 61",
+     "SC-30",
+     "SC-29.1",
+     "AC-16.8"
+    ],
+    "vectoriel": [
+     "PT-3.2",
+     "T1557",
+     "SC-12.3",
+     "SA-17.3",
+     "DORA art. 16"
+    ],
+    "hybride": [
+     "T1558.003",
+     "SC-30",
+     "AC-16.8",
+     "T1119",
+     "NIS2 art. 25"
+    ],
+    "decoupee": [
+     "T1558.003",
+     "T1119",
+     "T1557",
+     "T1003",
+     "SC-30"
+    ],
+    "decoupee_sf": [
+     "T1558.003",
+     "T1119",
+     "T1557",
+     "AC-16.8",
+     "SA-17.3"
+    ]
+   }
+  },
+  {
+   "id": "Q04",
+   "categorie": "identifiant",
+   "langue": "fr",
+   "groupes": [
+    [
+     "DORA art. 19"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "obligation",
+     "requete": "exigences sécurité des systèmes d'information financiers"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     1
+    ],
+    "vectoriel": [
+     4
+    ],
+    "hybride": [
+     1
+    ],
+    "decoupee": [
+     1
+    ],
+    "decoupee_sf": [
+     1
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "DORA art. 19",
+     "DORA art. 22",
+     "DORA art. 4",
+     "DORA art. 11",
+     "DORA art. 18"
+    ],
+    "vectoriel": [
+     "DORA art. 1",
+     "DORA art. 2",
+     "DORA art. 4",
+     "DORA art. 19",
+     "DORA art. 5"
+    ],
+    "hybride": [
+     "DORA art. 19",
+     "DORA art. 4",
+     "DORA art. 1",
+     "DORA art. 8",
+     "DORA art. 22"
+    ],
+    "decoupee": [
+     "DORA art. 19",
+     "DORA art. 1",
+     "DORA art. 45",
+     "DORA art. 9",
+     "DORA art. 27"
+    ],
+    "decoupee_sf": [
+     "DORA art. 19",
+     "DORA art. 1",
+     "DORA art. 9",
+     "DORA art. 45",
+     "DORA art. 27"
+    ]
+   }
+  },
+  {
+   "id": "Q05",
+   "categorie": "reglementaire",
+   "langue": "fr",
+   "groupes": [
+    [
+     "RGPD art. 33"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "obligation",
+     "requete": "délai de notification de violation de données personnelles à la CNIL"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     null
+    ],
+    "vectoriel": [
+     4
+    ],
+    "hybride": [
+     4
+    ],
+    "decoupee": [
+     1
+    ],
+    "decoupee_sf": [
+     1
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "RGPD art. 12",
+     "NIS2 art. 32",
+     "RGPD art. 65",
+     "RGPD art. 53",
+     "T1557.003"
+    ],
+    "vectoriel": [
+     "NIS2 art. 12",
+     "DORA art. 19",
+     "NIS2 art. 23",
+     "RGPD art. 33",
+     "DORA art. 42"
+    ],
+    "hybride": [
+     "NIS2 art. 12",
+     "DORA art. 19",
+     "NIS2 art. 23",
+     "RGPD art. 33",
+     "AC-9.3"
+    ],
+    "decoupee": [
+     "RGPD art. 33",
+     "NIS2 art. 23",
+     "DORA art. 42",
+     "NIS2 art. 46",
+     "AC-9.3"
+    ],
+    "decoupee_sf": [
+     "RGPD art. 33",
+     "NIS2 art. 23",
+     "NIS2 art. 46",
+     "DORA art. 42",
+     "PT-5.1"
+    ]
+   }
+  },
+  {
+   "id": "Q06",
+   "categorie": "reglementaire",
+   "langue": "fr",
+   "groupes": [
+    [
+     "RGPD art. 34"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "obligation",
+     "requete": "notification des violations de données personnelles RGPD"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     null
+    ],
+    "vectoriel": [
+     2
+    ],
+    "hybride": [
+     2
+    ],
+    "decoupee": [
+     1
+    ],
+    "decoupee_sf": [
+     1
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "RGPD art. 2",
+     "RGPD art. 53",
+     "RGPD art. 39",
+     "NIS2 art. 28",
+     "RGPD art. 17"
+    ],
+    "vectoriel": [
+     "SI-18.4",
+     "RGPD art. 34",
+     "SI-18.5",
+     "PT-5",
+     "PT-5.2"
+    ],
+    "hybride": [
+     "SI-18.4",
+     "RGPD art. 34",
+     "SI-18.5",
+     "PT-5",
+     "PT-5.2"
+    ],
+    "decoupee": [
+     "RGPD art. 34",
+     "RGPD art. 33",
+     "RGPD art. 19",
+     "SI-18.4",
+     "SI-18.5"
+    ],
+    "decoupee_sf": [
+     "RGPD art. 34",
+     "RGPD art. 33",
+     "RGPD art. 19",
+     "SI-18.4",
+     "SI-18.5"
+    ]
+   }
+  },
+  {
+   "id": "Q07",
+   "categorie": "reglementaire",
+   "langue": "fr",
+   "groupes": [
+    [
+     "RGPD art. 35"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "obligation",
+     "requete": "RGPD traitement vidéosurveillance impact"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     1
+    ],
+    "vectoriel": [
+     1
+    ],
+    "hybride": [
+     1
+    ],
+    "decoupee": [
+     1
+    ],
+    "decoupee_sf": [
+     1
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "RGPD art. 35",
+     "RGPD art. 37",
+     "RGPD art. 27",
+     "DORA art. 27",
+     "RGPD art. 26"
+    ],
+    "vectoriel": [
+     "RGPD art. 35",
+     "RA-8",
+     "CM-4",
+     "PE-6.3",
+     "CA-7.3"
+    ],
+    "hybride": [
+     "RGPD art. 35",
+     "RA-8",
+     "CM-4",
+     "PE-6.3",
+     "CA-7.3"
+    ],
+    "decoupee": [
+     "RGPD art. 35",
+     "RA-8",
+     "RGPD art. 57",
+     "CM-4",
+     "RGPD art. 32"
+    ],
+    "decoupee_sf": [
+     "RGPD art. 35",
+     "RA-8",
+     "RGPD art. 57",
+     "CM-4",
+     "RGPD art. 32"
+    ]
+   }
+  },
+  {
+   "id": "Q08",
+   "categorie": "reglementaire",
+   "langue": "fr",
+   "groupes": [
+    [
+     "RGPD art. 28"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "obligation",
+     "requete": "RGPD clauses contractuelles traitement données personnelles"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     1
+    ],
+    "vectoriel": [
+     3
+    ],
+    "hybride": [
+     3
+    ],
+    "decoupee": [
+     5
+    ],
+    "decoupee_sf": [
+     5
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "RGPD art. 28",
+     "RGPD art. 7",
+     "DORA art. 29",
+     "RGPD art. 2",
+     "RGPD art. 6"
+    ],
+    "vectoriel": [
+     "RGPD art. 88",
+     "DORA art. 30",
+     "RGPD art. 28",
+     "RGPD art. 13",
+     "DORA art. 28"
+    ],
+    "hybride": [
+     "RGPD art. 88",
+     "DORA art. 30",
+     "RGPD art. 28",
+     "RGPD art. 13",
+     "DORA art. 28"
+    ],
+    "decoupee": [
+     "RGPD art. 88",
+     "RGPD art. 13",
+     "RGPD art. 5",
+     "RGPD art. 4",
+     "RGPD art. 28"
+    ],
+    "decoupee_sf": [
+     "RGPD art. 88",
+     "RGPD art. 13",
+     "RGPD art. 5",
+     "RGPD art. 4",
+     "RGPD art. 28"
+    ]
+   }
+  },
+  {
+   "id": "Q09",
+   "categorie": "reglementaire",
+   "langue": "fr",
+   "groupes": [
+    [
+     "NIS2 art. 23"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "obligation",
+     "requete": "délai signalement incident important entité essentielle NIS 2"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     3
+    ],
+    "vectoriel": [
+     1
+    ],
+    "hybride": [
+     1
+    ],
+    "decoupee": [
+     1
+    ],
+    "decoupee_sf": [
+     1
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "NIS2 art. 11",
+     "NIS2 art. 10",
+     "NIS2 art. 23",
+     "NIS2 art. 30",
+     "NIS2 art. 12"
+    ],
+    "vectoriel": [
+     "NIS2 art. 23",
+     "NIS2 art. 30",
+     "NIS2 art. 13",
+     "NIS2 art. 10",
+     "NIS2 art. 15"
+    ],
+    "hybride": [
+     "NIS2 art. 23",
+     "NIS2 art. 30",
+     "NIS2 art. 13",
+     "NIS2 art. 10",
+     "NIS2 art. 15"
+    ],
+    "decoupee": [
+     "NIS2 art. 23",
+     "NIS2 art. 30",
+     "NIS2 art. 3",
+     "NIS2 art. 33",
+     "NIS2 art. 13"
+    ],
+    "decoupee_sf": [
+     "NIS2 art. 23",
+     "NIS2 art. 30",
+     "NIS2 art. 3",
+     "NIS2 art. 33",
+     "NIS2 art. 13"
+    ]
+   }
+  },
+  {
+   "id": "Q10",
+   "categorie": "reglementaire",
+   "langue": "fr",
+   "groupes": [
+    [
+     "NIS2 art. 20"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "obligation",
+     "requete": "formation obligatoire pour les membres du comité de direction en cybersécurité"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     1
+    ],
+    "vectoriel": [
+     1
+    ],
+    "hybride": [
+     1
+    ],
+    "decoupee": [
+     1
+    ],
+    "decoupee_sf": [
+     1
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "NIS2 art. 20",
+     "RGPD art. 64",
+     "NIS2 art. 32",
+     "NIS2 art. 7",
+     "NIS2 art. 33"
+    ],
+    "vectoriel": [
+     "NIS2 art. 20",
+     "NIS2 art. 21",
+     "RGPD art. 70",
+     "NIS2 art. 9",
+     "NIS2 art. 32"
+    ],
+    "hybride": [
+     "NIS2 art. 20",
+     "NIS2 art. 21",
+     "RGPD art. 70",
+     "NIS2 art. 9",
+     "NIS2 art. 32"
+    ],
+    "decoupee": [
+     "NIS2 art. 20",
+     "NIS2 art. 21",
+     "RGPD art. 70",
+     "NIS2 art. 1",
+     "NIS2 art. 9"
+    ],
+    "decoupee_sf": [
+     "NIS2 art. 20",
+     "NIS2 art. 21",
+     "RGPD art. 70",
+     "NIS2 art. 1",
+     "NIS2 art. 9"
+    ]
+   }
+  },
+  {
+   "id": "Q11",
+   "categorie": "reglementaire",
+   "langue": "fr",
+   "groupes": [
+    [
+     "DORA art. 26"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "obligation",
+     "requete": "tests d'intrusion red team pour les banques selon DORA"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     9
+    ],
+    "vectoriel": [
+     7
+    ],
+    "hybride": [
+     6
+    ],
+    "decoupee": [
+     2
+    ],
+    "decoupee_sf": [
+     3
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "CA-8.2",
+     "DORA art. 27",
+     "IR-4.11",
+     "CA-8.1",
+     "T1588.002"
+    ],
+    "vectoriel": [
+     "CA-8.2",
+     "DORA art. 27",
+     "SA-11.5",
+     "CA-8",
+     "CA-8.1"
+    ],
+    "hybride": [
+     "CA-8.2",
+     "DORA art. 27",
+     "SA-11.5",
+     "CA-8",
+     "CA-8.1"
+    ],
+    "decoupee": [
+     "DORA art. 27",
+     "DORA art. 26",
+     "DORA art. 13",
+     "CA-8.2",
+     "SA-11.5"
+    ],
+    "decoupee_sf": [
+     "DORA art. 27",
+     "CA-8.2",
+     "DORA art. 26",
+     "SA-11.5",
+     "CA-8.1"
+    ]
+   }
+  },
+  {
+   "id": "Q12",
+   "categorie": "reglementaire",
+   "langue": "fr",
+   "groupes": [
+    [
+     "DORA art. 12"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "obligation",
+     "requete": "sauvegarde et restauration des systèmes pour établissement financier"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     1
+    ],
+    "vectoriel": [
+     1
+    ],
+    "hybride": [
+     1
+    ],
+    "decoupee": [
+     1
+    ],
+    "decoupee_sf": [
+     1
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "DORA art. 12",
+     "DORA art. 23",
+     "DORA art. 1",
+     "DORA art. 16",
+     "DORA art. 27"
+    ],
+    "vectoriel": [
+     "DORA art. 12",
+     "SA-15.11",
+     "SI-12",
+     "DORA art. 1",
+     "DORA art. 9"
+    ],
+    "hybride": [
+     "DORA art. 12",
+     "SA-15.11",
+     "SI-12",
+     "DORA art. 1",
+     "DORA art. 9"
+    ],
+    "decoupee": [
+     "DORA art. 12",
+     "DORA art. 9",
+     "DORA art. 1",
+     "DORA art. 11",
+     "DORA art. 23"
+    ],
+    "decoupee_sf": [
+     "DORA art. 12",
+     "SA-15.11",
+     "DORA art. 9",
+     "SA-8.24",
+     "DORA art. 11"
+    ]
+   }
+  },
+  {
+   "id": "Q13",
+   "categorie": "reglementaire",
+   "langue": "fr",
+   "groupes": [
+    [
+     "RGPD art. 83"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "obligation",
+     "requete": "amende maximale violation RGPD entreprise"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     2
+    ],
+    "vectoriel": [
+     1
+    ],
+    "hybride": [
+     1
+    ],
+    "decoupee": [
+     1
+    ],
+    "decoupee_sf": [
+     1
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "NIS2 art. 34",
+     "RGPD art. 83",
+     "RGPD art. 84",
+     "RGPD art. 34",
+     "NIS2 art. 35"
+    ],
+    "vectoriel": [
+     "RGPD art. 83",
+     "RGPD art. 47",
+     "RGPD art. 84",
+     "RGPD art. 57",
+     "RGPD art. 23"
+    ],
+    "hybride": [
+     "RGPD art. 83",
+     "RGPD art. 47",
+     "RGPD art. 84",
+     "RGPD art. 57",
+     "RGPD art. 23"
+    ],
+    "decoupee": [
+     "RGPD art. 83",
+     "RGPD art. 84",
+     "RGPD art. 47",
+     "RGPD art. 57",
+     "RGPD art. 23"
+    ],
+    "decoupee_sf": [
+     "RGPD art. 83",
+     "RGPD art. 84",
+     "RGPD art. 47",
+     "RGPD art. 57",
+     "RGPD art. 23"
+    ]
+   }
+  },
+  {
+   "id": "Q14",
+   "categorie": "controle",
+   "langue": "fr",
+   "groupes": [
+    [
+     "IA-2.1",
+     "IA-2"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "technique",
+     "requete": "account use:domain admin without multi-factor authentication"
+    },
+    {
+     "type": "controle",
+     "requete": "access control:multi-factor authentication not enforced for privileged accounts"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     null
+    ],
+    "vectoriel": [
+     14
+    ],
+    "hybride": [
+     7
+    ],
+    "decoupee": [
+     10
+    ],
+    "decoupee_sf": [
+     7
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "T1568.001",
+     "NIS2 art. 21",
+     "T1036.006",
+     "T1036.007",
+     "DORA art. 63"
+    ],
+    "vectoriel": [
+     "T1078.002",
+     "T1136.002",
+     "T1556.001",
+     "T1484.002",
+     "T1584.001"
+    ],
+    "hybride": [
+     "T1078.002",
+     "T1136.002",
+     "T1556.001",
+     "T1484.002",
+     "AC-24.2"
+    ],
+    "decoupee": [
+     "T1136.002",
+     "T1078.002",
+     "T1556.001",
+     "T1584.001",
+     "T1484.002"
+    ],
+    "decoupee_sf": [
+     "AC-24.2",
+     "AC-14",
+     "T1078",
+     "T1621",
+     "T1484.002"
+    ]
+   }
+  },
+  {
+   "id": "Q15",
+   "categorie": "controle",
+   "langue": "fr",
+   "groupes": [
+    [
+     "AC-2.3",
+     "AC-2"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "controle",
+     "requete": "inactive accounts not disabled after employee departure"
+    },
+    {
+     "type": "obligation",
+     "requete": "RGPD obligations on data retention and access rights for former employees"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     null
+    ],
+    "vectoriel": [
+     12
+    ],
+    "hybride": [
+     7
+    ],
+    "decoupee": [
+     1
+    ],
+    "decoupee_sf": [
+     2
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "DORA art. 31",
+     "DORA art. 8",
+     "RGPD art. 44",
+     "DORA art. 2",
+     "RGPD art. 51"
+    ],
+    "vectoriel": [
+     "T1078",
+     "T1136.003",
+     "T1078.003",
+     "AU-11.1",
+     "T1137"
+    ],
+    "hybride": [
+     "T1078",
+     "T1136.003",
+     "T1078.003",
+     "AU-11.1",
+     "T1137"
+    ],
+    "decoupee": [
+     "AC-2.2",
+     "AC-2.8",
+     "AC-2.1",
+     "RGPD art. 96",
+     "AC-2.3"
+    ],
+    "decoupee_sf": [
+     "T1078",
+     "AC-2.2",
+     "AC-2.8",
+     "T1136.003",
+     "AC-2.1"
+    ]
+   }
+  },
+  {
+   "id": "Q16",
+   "categorie": "controle",
+   "langue": "fr",
+   "groupes": [
+    [
+     "CP-9.1",
+     "CP-9"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "controle",
+     "requete": "backup integrity verification missing"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     null
+    ],
+    "vectoriel": [
+     1
+    ],
+    "hybride": [
+     1
+    ],
+    "decoupee": [
+     1
+    ],
+    "decoupee_sf": [
+     1
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "DORA art. 12",
+     "RGPD art. 22",
+     "RGPD art. 9",
+     "RGPD art. 49",
+     "RGPD art. 6"
+    ],
+    "vectoriel": [
+     "CP-9.1",
+     "CP-9.2",
+     "T1552.003",
+     "DORA art. 12",
+     "SA-8.24"
+    ],
+    "hybride": [
+     "CP-9.1",
+     "CP-9.2",
+     "T1552.003",
+     "DORA art. 12",
+     "SA-8.24"
+    ],
+    "decoupee": [
+     "CP-9.1",
+     "SI-3.6",
+     "SI-14.1",
+     "SI-7.9",
+     "CP-9.2"
+    ],
+    "decoupee_sf": [
+     "CP-9.1",
+     "SI-3.6",
+     "SI-14.1",
+     "SI-7.9",
+     "CP-9.2"
+    ]
+   }
+  },
+  {
+   "id": "Q17",
+   "categorie": "controle",
+   "langue": "fr",
+   "groupes": [
+    [
+     "SI-2"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "controle",
+     "requete": "patch management failure for vulnerable software"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     null
+    ],
+    "vectoriel": [
+     10
+    ],
+    "hybride": [
+     13
+    ],
+    "decoupee": [
+     2
+    ],
+    "decoupee_sf": [
+     5
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "NIS2 art. 12",
+     "NIS2 art. 10",
+     "NIS2 art. 37",
+     "NIS2 art. 21",
+     "RGPD art. 45"
+    ],
+    "vectoriel": [
+     "T1505",
+     "T1584.004",
+     "MA-3.6",
+     "T1195.002",
+     "T1195"
+    ],
+    "hybride": [
+     "T1505",
+     "T1584.004",
+     "MA-3.6",
+     "T1195.002",
+     "T1195"
+    ],
+    "decoupee": [
+     "MA-3.6",
+     "SI-2",
+     "MA-4.6",
+     "SA-11.6",
+     "CM-7.1"
+    ],
+    "decoupee_sf": [
+     "MA-3.6",
+     "T1195.002",
+     "T1204.005",
+     "T1195.001",
+     "SI-2"
+    ]
+   }
+  },
+  {
+   "id": "Q18",
+   "categorie": "controle",
+   "langue": "fr",
+   "groupes": [
+    [
+     "AC-6",
+     "AC-6.5"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "controle",
+     "requete": "local administrator privileges assigned to accounting users"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     null
+    ],
+    "vectoriel": [
+     4
+    ],
+    "hybride": [
+     4
+    ],
+    "decoupee": [
+     1
+    ],
+    "decoupee_sf": [
+     5
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "DORA art. 63",
+     "DORA art. 59",
+     "T1552.006",
+     "PM-20.1",
+     "PS-4.1"
+    ],
+    "vectoriel": [
+     "T1078.003",
+     "T1136.001",
+     "T1087.001",
+     "AC-6.6",
+     "IA-4.4"
+    ],
+    "hybride": [
+     "T1078.003",
+     "T1136.001",
+     "T1087.001",
+     "AC-6.6",
+     "IA-4.4"
+    ],
+    "decoupee": [
+     "AC-6.5",
+     "AC-6.6",
+     "AC-2.7",
+     "AC-2.2",
+     "AC-6.2"
+    ],
+    "decoupee_sf": [
+     "T1078.003",
+     "T1136.001",
+     "T1087.001",
+     "T1098.007",
+     "AC-6.5"
+    ]
+   }
+  },
+  {
+   "id": "Q19",
+   "categorie": "controle",
+   "langue": "fr",
+   "groupes": [
+    [
+     "SC-28"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "controle",
+     "requete": "missing encryption of portable computers"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     null
+    ],
+    "vectoriel": [
+     null
+    ],
+    "hybride": [
+     null
+    ],
+    "decoupee": [
+     null
+    ],
+    "decoupee_sf": [
+     null
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "AC-20.2",
+     "AC-20.5",
+     "MP-6.3",
+     "T1055.002",
+     "MP-7"
+    ],
+    "vectoriel": [
+     "AC-19.4",
+     "AC-20.5",
+     "AC-20.2",
+     "SC-8",
+     "MP-6.3"
+    ],
+    "hybride": [
+     "AC-19.4",
+     "AC-20.5",
+     "AC-20.2",
+     "SC-8",
+     "T1027.002"
+    ],
+    "decoupee": [
+     "MP-6.3",
+     "SC-8",
+     "MP-7",
+     "AC-20.5",
+     "AC-7.2"
+    ],
+    "decoupee_sf": [
+     "MP-6.3",
+     "T1027.002",
+     "AC-19.5",
+     "PE-3.4",
+     "MP-7"
+    ]
+   }
+  },
+  {
+   "id": "Q20",
+   "categorie": "controle",
+   "langue": "fr",
+   "groupes": [
+    [
+     "CM-8"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "controle",
+     "requete": "missing inventory of hardware and software assets"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     null
+    ],
+    "vectoriel": [
+     1
+    ],
+    "hybride": [
+     1
+    ],
+    "decoupee": [
+     1
+    ],
+    "decoupee_sf": [
+     1
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "DORA art. 8",
+     "DORA art. 7",
+     "NIS2 art. 10",
+     "DORA art. 40",
+     "DORA art. 36"
+    ],
+    "vectoriel": [
+     "CM-8.2",
+     "CM-8.1",
+     "PM-5",
+     "PM-5.1",
+     "SI-2.5"
+    ],
+    "hybride": [
+     "CM-8.2",
+     "CM-8.1",
+     "PM-5",
+     "PM-5.1",
+     "DORA art. 16"
+    ],
+    "decoupee": [
+     "CM-8.2",
+     "PM-5",
+     "CM-8.1",
+     "CM-8",
+     "PM-5.1"
+    ],
+    "decoupee_sf": [
+     "CM-8.2",
+     "PM-5",
+     "CM-8.1",
+     "CM-8",
+     "PM-5.1"
+    ]
+   }
+  },
+  {
+   "id": "Q21",
+   "categorie": "controle",
+   "langue": "en",
+   "groupes": [
+    [
+     "AC-7"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "technique",
+     "requete": "brute force attack without account lockout"
+    },
+    {
+     "type": "controle",
+     "requete": "account lockout mechanism missing for failed login attempts"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     16
+    ],
+    "vectoriel": [
+     1
+    ],
+    "hybride": [
+     1
+    ],
+    "decoupee": [
+     1
+    ],
+    "decoupee_sf": [
+     1
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "T1110",
+     "T1110.001",
+     "T1201",
+     "T1110.003",
+     "T1558.003"
+    ],
+    "vectoriel": [
+     "AC-7",
+     "T1110",
+     "AC-9.1",
+     "T1110.001",
+     "T1556.006"
+    ],
+    "hybride": [
+     "AC-7",
+     "T1110",
+     "AC-9.1",
+     "T1110.001",
+     "T1556.006"
+    ],
+    "decoupee": [
+     "AC-7",
+     "T1110",
+     "AC-9.1",
+     "T1556.006",
+     "T1110.001"
+    ],
+    "decoupee_sf": [
+     "AC-7",
+     "T1110.001",
+     "AC-7.4",
+     "T1556.006",
+     "T1110"
+    ]
+   }
+  },
+  {
+   "id": "Q22",
+   "categorie": "controle",
+   "langue": "fr",
+   "groupes": [
+    [
+     "AT-2",
+     "AT-2.1",
+     "AT-2.3"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "controle",
+     "requete": "missing employee security awareness training on phishing"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     13
+    ],
+    "vectoriel": [
+     10
+    ],
+    "hybride": [
+     5
+    ],
+    "decoupee": [
+     1
+    ],
+    "decoupee_sf": [
+     4
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "T1589.003",
+     "T1591",
+     "T1586.002",
+     "T1566.004",
+     "T1589"
+    ],
+    "vectoriel": [
+     "T1598",
+     "T1598.003",
+     "T1566",
+     "T1598.004",
+     "T1110.003"
+    ],
+    "hybride": [
+     "T1598",
+     "T1598.003",
+     "T1566",
+     "T1598.004",
+     "AT-2.3"
+    ],
+    "decoupee": [
+     "AT-2.1",
+     "AT-2.3",
+     "AT-2",
+     "AT-2.4",
+     "PS-8"
+    ],
+    "decoupee_sf": [
+     "T1598",
+     "T1566",
+     "T1598.003",
+     "AT-2.1",
+     "AT-2.3"
+    ]
+   }
+  },
+  {
+   "id": "Q23",
+   "categorie": "technique",
+   "langue": "fr",
+   "groupes": [
+    [
+     "T1003.001"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "technique",
+     "requete": "credential dumping using LSASS memory extraction"
+    },
+    {
+     "type": "controle",
+     "requete": "access control for LSASS process memory"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     1
+    ],
+    "vectoriel": [
+     1
+    ],
+    "hybride": [
+     1
+    ],
+    "decoupee": [
+     1
+    ],
+    "decoupee_sf": [
+     1
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "T1003.001",
+     "T1547.008",
+     "RGPD art. 81",
+     "DORA art. 17",
+     "T1003.004"
+    ],
+    "vectoriel": [
+     "T1003.001",
+     "T1557.001",
+     "T1003.004",
+     "T1564.004",
+     "T1556"
+    ],
+    "hybride": [
+     "T1003.001",
+     "T1557.001",
+     "T1003.004",
+     "T1564.004",
+     "AT-2.1"
+    ],
+    "decoupee": [
+     "T1003.001",
+     "T1003.004",
+     "T1556",
+     "T1003.002",
+     "T1557.001"
+    ],
+    "decoupee_sf": [
+     "T1003.001",
+     "T1003.004",
+     "T1556",
+     "T1003.002",
+     "T1003"
+    ]
+   }
+  },
+  {
+   "id": "Q24",
+   "categorie": "technique",
+   "langue": "fr",
+   "groupes": [
+    [
+     "T1550.002"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "technique",
+     "requete": "NTLM relay attack using stolen hash"
+    },
+    {
+     "type": "controle",
+     "requete": "Missing NTLM authentication request inspection or blocking"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     2
+    ],
+    "vectoriel": [
+     1
+    ],
+    "hybride": [
+     1
+    ],
+    "decoupee": [
+     1
+    ],
+    "decoupee_sf": [
+     5
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "T1550.003",
+     "T1550.002",
+     "T1021.002",
+     "T1110.002",
+     "T1003.005"
+    ],
+    "vectoriel": [
+     "T1550.002",
+     "T1110.002",
+     "T1134.001",
+     "T1557.001",
+     "T1550.003"
+    ],
+    "hybride": [
+     "T1550.002",
+     "T1110.002",
+     "T1134.001",
+     "T1557.001",
+     "T1550.003"
+    ],
+    "decoupee": [
+     "T1550.002",
+     "T1110.002",
+     "T1557.001",
+     "T1134.001",
+     "T1550.003"
+    ],
+    "decoupee_sf": [
+     "T1557.001",
+     "T1550.003",
+     "T1557",
+     "T1547.004",
+     "T1550.002"
+    ]
+   }
+  },
+  {
+   "id": "Q25",
+   "categorie": "technique",
+   "langue": "fr",
+   "groupes": [
+    [
+     "T1552.006"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "technique",
+     "requete": "credential access through Group Policy Preferences XML files"
+    },
+    {
+     "type": "controle",
+     "requete": "access control for sensitive configuration files in SYSVOL"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     1
+    ],
+    "vectoriel": [
+     1
+    ],
+    "hybride": [
+     1
+    ],
+    "decoupee": [
+     1
+    ],
+    "decoupee_sf": [
+     1
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "T1552.006",
+     "T1484.001",
+     "T1615",
+     "DORA art. 45",
+     "NIS2 art. 29"
+    ],
+    "vectoriel": [
+     "T1552.006",
+     "T1615",
+     "T1003.002",
+     "T1003.003",
+     "T1555.005"
+    ],
+    "hybride": [
+     "T1552.006",
+     "T1615",
+     "T1003.002",
+     "T1003.003",
+     "AC-2.9"
+    ],
+    "decoupee": [
+     "T1552.006",
+     "T1615",
+     "T1555.004",
+     "T1552.001",
+     "T1484.001"
+    ],
+    "decoupee_sf": [
+     "T1552.006",
+     "T1484.001",
+     "T1615",
+     "T1555.004",
+     "T1552.001"
+    ]
+   }
+  },
+  {
+   "id": "Q26",
+   "categorie": "technique",
+   "langue": "en",
+   "groupes": [
+    [
+     "T1110.003"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "technique",
+     "requete": "brute force attack using common passwords"
+    },
+    {
+     "type": "controle",
+     "requete": "account lockout controls missing or ineffective"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     1
+    ],
+    "vectoriel": [
+     1
+    ],
+    "hybride": [
+     1
+    ],
+    "decoupee": [
+     1
+    ],
+    "decoupee_sf": [
+     2
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "T1110.003",
+     "T1201",
+     "T1110.001",
+     "IA-5.8",
+     "T1110"
+    ],
+    "vectoriel": [
+     "T1110.003",
+     "T1110.001",
+     "T1110.004",
+     "IA-5.8",
+     "T1556.001"
+    ],
+    "hybride": [
+     "T1110.003",
+     "T1110.001",
+     "T1110.004",
+     "IA-5.8",
+     "T1556.001"
+    ],
+    "decoupee": [
+     "T1110.003",
+     "T1110.001",
+     "AC-7",
+     "T1110.004",
+     "AC-7.4"
+    ],
+    "decoupee_sf": [
+     "T1078",
+     "T1110.003",
+     "T1110.001",
+     "AC-7",
+     "T1110.004"
+    ]
+   }
+  },
+  {
+   "id": "Q27",
+   "categorie": "technique",
+   "langue": "fr",
+   "groupes": [
+    [
+     "T1557.001"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "technique",
+     "requete": "LLMNR poisoning using Responder to capture password hashes"
+    },
+    {
+     "type": "controle",
+     "requete": "Missing LLMNR/NBT-NS response filtering or blocking in network security controls"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     1
+    ],
+    "vectoriel": [
+     1
+    ],
+    "hybride": [
+     1
+    ],
+    "decoupee": [
+     1
+    ],
+    "decoupee_sf": [
+     1
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "T1557.001",
+     "T1550.002",
+     "T1110.002",
+     "SI-19.4",
+     "T1003.005"
+    ],
+    "vectoriel": [
+     "T1557.001",
+     "T1557.002",
+     "T1040",
+     "T1110.002",
+     "T1557"
+    ],
+    "hybride": [
+     "T1557.001",
+     "T1557.002",
+     "T1040",
+     "T1110.002",
+     "SI-20"
+    ],
+    "decoupee": [
+     "T1557.001",
+     "T1557.002",
+     "T1110.002",
+     "T1040",
+     "T1557"
+    ],
+    "decoupee_sf": [
+     "T1557.001",
+     "T1040",
+     "T1557",
+     "T1557.002",
+     "T1110.002"
+    ]
+   }
+  },
+  {
+   "id": "Q28",
+   "categorie": "transverse",
+   "langue": "fr",
+   "groupes": [
+    [
+     "T1047"
+    ],
+    [
+     "SI-4"
+    ],
+    [
+     "AU-6",
+     "AU-6.3",
+     "AU-6.5"
+    ],
+    [
+     "NIS2 art. 21"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "controle",
+     "requete": "WMI lateral movement detection missing in EDR"
+    },
+    {
+     "type": "obligation",
+     "requete": "SIEM integration requirement for threat detection"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     4,
+     null,
+     null,
+     null
+    ],
+    "vectoriel": [
+     4,
+     1,
+     null,
+     null
+    ],
+    "hybride": [
+     4,
+     1,
+     null,
+     null
+    ],
+    "decoupee": [
+     8,
+     1,
+     null,
+     null
+    ],
+    "decoupee_sf": [
+     1,
+     2,
+     null,
+     null
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "T1685",
+     "RGPD art. 39",
+     "T1210",
+     "T1047",
+     "T1546.003"
+    ],
+    "vectoriel": [
+     "SI-4",
+     "DORA art. 16",
+     "SI-7",
+     "T1047",
+     "SI-4.15"
+    ],
+    "hybride": [
+     "SI-4",
+     "DORA art. 16",
+     "SI-7",
+     "T1047",
+     "SI-4.15"
+    ],
+    "decoupee": [
+     "SI-4.15",
+     "DORA art. 26",
+     "DORA art. 16",
+     "SI-3.8",
+     "SI-7.7"
+    ],
+    "decoupee_sf": [
+     "T1047",
+     "SI-4.2",
+     "SI-4",
+     "SI-7.7",
+     "DORA art. 16"
+    ]
+   }
+  },
+  {
+   "id": "Q29",
+   "categorie": "transverse",
+   "langue": "fr",
+   "groupes": [
+    [
+     "T1486"
+    ],
+    [
+     "T1490"
+    ],
+    [
+     "CP-9",
+     "CP-9.1"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "technique",
+     "requete": "ransomware encryption of file servers and deletion of volume shadow copies"
+    },
+    {
+     "type": "controle",
+     "requete": "backup integrity verification failure in network-connected backups"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     16,
+     null,
+     null
+    ],
+    "vectoriel": [
+     1,
+     null,
+     null
+    ],
+    "hybride": [
+     1,
+     null,
+     null
+    ],
+    "decoupee": [
+     1,
+     15,
+     8
+    ],
+    "decoupee_sf": [
+     2,
+     16,
+     8
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "DORA art. 12",
+     "NIS2 art. 6",
+     "DORA art. 9",
+     "NIS2 art. 21",
+     "NIS2 art. 42"
+    ],
+    "vectoriel": [
+     "T1486",
+     "T1070.004",
+     "T1027.013",
+     "T1496.002",
+     "T1125"
+    ],
+    "hybride": [
+     "T1486",
+     "T1070.004",
+     "T1027.013",
+     "T1496.002",
+     "AC-4.25"
+    ],
+    "decoupee": [
+     "T1486",
+     "T1027.013",
+     "T1070.004",
+     "T1679",
+     "T1561.001"
+    ],
+    "decoupee_sf": [
+     "T1518.002",
+     "T1486",
+     "T1027.013",
+     "T1070.004",
+     "T1679"
+    ]
+   }
+  },
+  {
+   "id": "Q30",
+   "categorie": "transverse",
+   "langue": "fr",
+   "groupes": [
+    [
+     "T1558.003"
+    ],
+    [
+     "IA-5",
+     "IA-5.1"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "technique",
+     "requete": "Kerberoasting using weak service account passwords"
+    },
+    {
+     "type": "controle",
+     "requete": "Absence of password rotation policy for service accounts"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     2,
+     null
+    ],
+    "vectoriel": [
+     3,
+     null
+    ],
+    "hybride": [
+     3,
+     5
+    ],
+    "decoupee": [
+     3,
+     8
+    ],
+    "decoupee_sf": [
+     12,
+     7
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "DORA art. 58",
+     "T1558.003",
+     "T1482",
+     "T1550.003",
+     "DORA art. 46"
+    ],
+    "vectoriel": [
+     "T1110.001",
+     "T1558.004",
+     "T1558.003",
+     "T1558",
+     "T1212"
+    ],
+    "hybride": [
+     "T1110.001",
+     "T1558.004",
+     "T1558.003",
+     "T1558",
+     "IA-5.1"
+    ],
+    "decoupee": [
+     "T1110.001",
+     "T1558.004",
+     "T1558.003",
+     "T1110.003",
+     "T1558"
+    ],
+    "decoupee_sf": [
+     "T1110.001",
+     "T1110.003",
+     "T1558.004",
+     "T1110.004",
+     "T1550.002"
+    ]
+   }
+  },
+  {
+   "id": "Q31",
+   "categorie": "transverse",
+   "langue": "en",
+   "groupes": [
+    [
+     "T1190"
+    ],
+    [
+     "RGPD art. 33"
+    ],
+    [
+     "RGPD art. 34"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "obligation",
+     "requete": "GDPR obligations after customer data breach"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     19,
+     null,
+     null
+    ],
+    "vectoriel": [
+     15,
+     null,
+     1
+    ],
+    "hybride": [
+     17,
+     null,
+     1
+    ],
+    "decoupee": [
+     null,
+     6,
+     1
+    ],
+    "decoupee_sf": [
+     null,
+     11,
+     1
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "T1020",
+     "T1555.005",
+     "RGPD art. 90",
+     "T1550.004",
+     "T1539"
+    ],
+    "vectoriel": [
+     "RGPD art. 34",
+     "T1567.002",
+     "T1584.006",
+     "DORA art. 3",
+     "T1213.006"
+    ],
+    "hybride": [
+     "RGPD art. 34",
+     "T1567.002",
+     "T1584.006",
+     "DORA art. 3",
+     "T1213.006"
+    ],
+    "decoupee": [
+     "RGPD art. 34",
+     "RGPD art. 47",
+     "RGPD art. 46",
+     "RGPD art. 99",
+     "NIS2 art. 35"
+    ],
+    "decoupee_sf": [
+     "RGPD art. 34",
+     "RGPD art. 47",
+     "RGPD art. 46",
+     "RGPD art. 99",
+     "NIS2 art. 35"
+    ]
+   }
+  },
+  {
+   "id": "Q32",
+   "categorie": "transverse",
+   "langue": "fr",
+   "groupes": [
+    [
+     "DORA art. 30"
+    ],
+    [
+     "DORA art. 28"
+    ]
+   ],
+   "sous_questions": [
+    {
+     "type": "controle",
+     "requete": "cloud service provider security requirements"
+    },
+    {
+     "type": "obligation",
+     "requete": "NIS 2 compliance for cloud service providers in insurance sector"
+    }
+   ],
+   "rangs": {
+    "bm25": [
+     3,
+     2
+    ],
+    "vectoriel": [
+     1,
+     3
+    ],
+    "hybride": [
+     1,
+     3
+    ],
+    "decoupee": [
+     4,
+     12
+    ],
+    "decoupee_sf": [
+     9,
+     3
+    ]
+   },
+   "top5": {
+    "bm25": [
+     "DORA art. 29",
+     "DORA art. 28",
+     "DORA art. 30",
+     "DORA art. 37",
+     "DORA art. 31"
+    ],
+    "vectoriel": [
+     "DORA art. 30",
+     "T1098.003",
+     "DORA art. 28",
+     "T1484.002",
+     "T1078.004"
+    ],
+    "hybride": [
+     "DORA art. 30",
+     "T1098.003",
+     "DORA art. 28",
+     "T1484.002",
+     "T1078.004"
+    ],
+    "decoupee": [
+     "PS-7",
+     "SA-9",
+     "CP-8.4",
+     "DORA art. 30",
+     "SA-4.5"
+    ],
+    "decoupee_sf": [
+     "PS-7",
+     "T1078.004",
+     "DORA art. 28",
+     "T1567.002",
+     "SA-9"
+    ]
+   }
+  }
+ ]
+}

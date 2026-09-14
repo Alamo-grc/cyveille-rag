@@ -1,0 +1,112 @@
+{
+ "label": "garde_fou_Q31",
+ "modele": "mistralai/ministral-3-14b-reasoning",
+ "date": "2026-09-13 13:42",
+ "config": {
+  "k": 10,
+  "reserve": 3,
+  "max_car_total": 14000,
+  "poids_rang": [
+   3,
+   2,
+   2
+  ],
+  "temperature": 0.2,
+  "consigne": 3,
+  "detection": 5,
+  "garde_fou": true
+ },
+ "questions": [
+  {
+   "question": "Customer database exfiltrated through a vulnerable web application; which GDPR obligations apply after the breach?",
+   "modele": "mistralai/ministral-3-14b-reasoning",
+   "sous_questions": [
+    {
+     "type": "obligation",
+     "requete": "GDPR obligations after customer data breach"
+    }
+   ],
+   "fournis": [
+    "RGPD art. 90",
+    "RGPD art. 39",
+    "RGPD art. 17",
+    "RGPD art. 23",
+    "RGPD art. 28",
+    "T1213.006",
+    "SI-20",
+    "T1189",
+    "T1190",
+    "AC-23"
+   ],
+   "car_extraits": 13051,
+   "reponse": "En cas d'exfiltration de données à caractère personnel via une application web vulnérable, les obligations suivantes s'appliquent selon le RGPD :\n\n1. **Droit à l'effacement (droit à l'oubli)** :\n   - La personne concernée peut demander l'effacement des données si elles ne sont plus nécessaires au regard de leur finalité ou si le traitement est illicite [RGPD art. 17].\n   - Le responsable du traitement doit prendre des mesures raisonnables, y compris techniques, pour informer les autres responsables traitant ces données de la demande d'effacement.\n\n2. **Obligations générales du responsable du traitement** :\n   - Le sous-traitant doit veiller à ce que les personnes autorisées à traiter les données respectent la confidentialité ou soient soumises à une obligation légale de secret [RGPD art. 28].\n   - En cas d'exfiltration, cela implique de vérifier si des sous-traitants ont été impliqués et d'assurer leur conformité aux obligations de protection des données.\n\n**Les extraits fournis ne couvrent pas** :\n- Les détails sur la notification de la violation de données.\n- Les mesures de remédiation spécifiques (ex : renforcement des contrôles d'accès, audit des vulnérabilités).\n- Les obligations liées à l'analyse d'impact si la violation nécessite une évaluation des risques.",
+   "car_reflexion": 0,
+   "fin": "stop",
+   "usage": {
+    "prompt_tokens": 4159,
+    "completion_tokens": 293,
+    "total_tokens": 4452,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "verification": {
+    "fourni": [
+     "RGPD art. 17",
+     "RGPD art. 28"
+    ],
+    "renvoi": [],
+    "point": [],
+    "hors_extraits": [],
+    "inconnu": [],
+    "hors_corpus": [],
+    "points": {}
+   },
+   "extraits": "[RGPD art. 90] Obligations de secret (Reglement (UE) 2016/679 (RGPD), RGPD)\n1. Les États membres peuvent adopter des règles spécifiques afin de définir les pouvoirs des autorités de contrôle visés à l'article 58, paragraphe 1, points e) et f) à l'égard des responsables du traitement ou des sous-traitants qui sont soumis, en vertu du droit de l'Union ou du droit d'un État membre ou de règles arrêtées par les organismes nationaux compétents, à une obligation de secret professionnel ou à d'autres obligations de secret équivalentes, lorsque cela est nécessaire et proportionné pour concilier le droit à la protection des données à caractère personnel et l'obligation de secret. Ces règles ne sont applicables qu'en ce qui concerne les données à caractère personnel que le responsable du traitement ou le sous-traitant a reçues ou a obtenues dans le cadre d'une activité couverte par ladite obligation de secret.\n2. Chaque État membre notifie à la Commission les règles qu'il adopte en vertu du paragraphe 1, au plus tard le 25 mai 2018, et, sans tarder, toute modification ultérieure les concernant.\n\n[RGPD art. 39] Missions du délégué à la protection des données (Reglement (UE) 2016/679 (RGPD), RGPD)\n1. Les missions du délégué à la protection des données sont au moins les suivantes:\na)\ninformer et conseiller le responsable du traitement ou le sous-traitant ainsi que les employés qui procèdent au traitement sur les obligations qui leur incombent en vertu du présent règlement et d'autres dispositions du droit de l'Union ou du droit des États membres en matière de protection des données;\nb)\ncontrôler le respect du présent règlement, d'autres dispositions du droit de l'Union ou du droit des États membres en matière de protection des données et des règles internes du responsable du traitement ou du sous-traitant en matière de protection des données à caractère personnel, y compris en ce qui concerne la répartition des responsabilités, la sensibilisation et la formation du personnel participant aux opérations de traitement, et les audits s'y rapportant;\nc)\ndispenser des conseils, sur demande, en ce qui concerne l'analyse d'impact relative à la protection des données et vérifier l'exécution de celle-ci en vertu de l'article 35;\nd)\ncoopérer avec l'autorité de contrôle;\ne)\nfaire office de point de contact pour l'autorité de contrôle sur les questions relatives au traitement, y compris la consultation préalable visée à l'article 36, et mener des consultations, le cas échéant, sur tout autre sujet.\n2. Le délégué à la protection des données tient dûment compte, dans l'accomplissement de ses missions, du risque associé aux opérations de traitement compte tenu de la nature, de la portée, du contexte et des finalités du traitement.\nSection 5\nCodes de conduite et certification\n\n[RGPD art. 17] Droit à l'effacement («droit à l'oubli») (Reglement (UE) 2016/679 (RGPD), RGPD)\n1. La personne concernée a le droit d'obtenir du responsable du traitement l'effacement, dans les meilleurs délais, de données à caractère personnel la concernant et le responsable du traitement a l'obligation d'effacer ces données à caractère personnel dans les meilleurs délais, lorsque l'un des motifs suivants s'applique:\n[...]\na)\nles données à caractère personnel ne sont plus nécessaires au regard des finalités pour lesquelles elles ont été collectées ou traitées d'une autre manière;\nb)\nla personne concernée retire le consentement sur lequel est fondé le traitement, conformément à l'article 6, paragraphe 1, point a), ou à l'article 9, paragraphe 2, point a), et il n'existe pas d'autre fondement juridique au traitement;\n[...]\nd)\nles données à caractère personnel ont fait l'objet d'un traitement illicite;\ne)\nles données à caractère personnel doivent être effacées pour respecter une obligation légale qui est prévue par le droit de l'Union ou par le droit de l'État membre auquel le responsable du traitement est soumis;\n[...]\nf)\nles données à caractère personnel ont été collectées dans le cadre de l'offre de services de la société de l'information visée à l'article 8, paragraphe 1.\n2. Lorsqu'il a rendu publiques les données à caractère personnel et qu'il est tenu de les effacer en vertu du paragraphe 1, le responsable du traitement, compte tenu des technologies disponibles et des coûts de mise en œuvre, prend des mesures raisonnables, y compris d'ordre technique, pour informer les responsables du traitement qui traitent ces données à caractère personnel que la personne concernée a demandé l'effacement par ces responsables du traitement de tout lien vers ces données à caractère personnel, ou de toute copie ou reproduction de celles-ci.\n[...]\n3. Les paragraphes 1 et 2 ne s'appliquent pas dans la mesure où ce traitement est nécessaire:\na)\nà l'exercice du droit à la liberté d'expression et d'information;\nb)\npour respecter une obligation légale qui requiert le traitement prévue par le droit de l'Union ou par le droit de l'État membre auquel le responsable du traitement est soumis, ou pour exécuter une mission d'intérêt public ou relevant de l'exercice de l'autorité publique dont est investi le responsable du traitement;\n[...]\n\n[RGPD art. 23] Limitations (Reglement (UE) 2016/679 (RGPD), RGPD)\n[...]\nf)\nla protection de l'indépendance de la justice et des procédures judiciaires;\ng)\nla prévention et la détection de manquements à la déontologie des professions réglementées, ainsi que les enquêtes et les poursuites en la matière;\n[...]\nh)\nune mission de contrôle, d'inspection ou de réglementation liée, même occasionnellement, à l'exercice de l'autorité publique, dans les cas visés aux points a) à e) et g);\ni)\nla protection de la personne concernée ou des droits et libertés d'autrui;\n[...]\nb)\naux catégories de données à caractère personnel;\nc)\nà l'étendue des limitations introduites;\nd)\naux garanties destinées à prévenir les abus ou l'accès ou le transfert illicites;\ne)\nà la détermination du responsable du traitement ou des catégories de responsables du traitement;\n[...]\nf)\naux durées de conservation et aux garanties applicables, en tenant compte de la nature, de la portée et des finalités du traitement ou des catégories de traitement;\ng)\naux risques pour les droits et libertés des personnes concernées; et\n[...]\nh)\nau droit des personnes concernées d'être informées de la limitation, à moins que cela risque de nuire à la finalité de la limitation.\nCHAPITRE IV\nResponsable du traitement et sous-traitant\nSection 1\nObligations générales\n\n[RGPD art. 28] Sous-traitant (Reglement (UE) 2016/679 (RGPD), RGPD)\n[...]\nb)\nveille à ce que les personnes autorisées à traiter les données à caractère personnel s'engagent à respecter la confidentialité ou soient soumises à une obligation légale appropriée de confidentialité;\n[...]\n4. Lorsqu'un sous-traitant recrute un autre sous-traitant pour mener des activités de traitement spécifiques pour le compte du responsable du traitement, les mêmes obligations en matière de protection de données que celles fixées dans le contrat ou un autre acte juridique entre le responsable du traitement et le sous-traitant conformément au paragraphe 3, sont imposées à cet autre sous-traitant par contrat ou au moyen d'un autre acte juridique au titre du droit de l'Union ou du droit d'un État membre, en particulier pour ce qui est de présenter des garanties suffisantes quant à la mise en œuvre de mesures techniques et organisationnelles appropriées de manière à ce que le traitement réponde aux exigences du présent règlement. Lorsque cet autre sous-traitant ne remplit pas ses obligations en matière de protection des données, le sous-traitant initial demeure pleinement responsable devant le responsable du traitement de l'exécution par l'autre sous-traitant de ses obligations.\n[...]\n\n[T1213.006] Databases (MITRE ATT&CK Enterprise, collection)\nAdversaries may leverage databases to mine valuable information. These databases may be hosted on-premises or in the cloud (both in platform-as-a-service and software-as-a-service environments). \n\nExamples of databases from which information may be collected include MySQL, PostgreSQL, MongoDB, Amazon Relational Database Service, Azure SQL Database, Google Firebase, and Snowflake. Databases may include a variety of information of interest to adversaries, such as usernames, hashed passwords, personally identifiable information, and financial data. Data collected from databases may be used for Lateral Movement, Command and Control, or Exfiltration. Data exfiltrated from databases may also be used to extort victims or may be sold for profit.\n\n[SI-20] Tainting (NIST SP 800-53 rev5 - catalogue de controles, SI System and Information Integrity)\nEmbed data or capabilities in the following systems or system components to determine if organizational data has been exfiltrated or improperly removed from the organization: [paramètre].\n\nMany cyber-attacks target organizational information, or information that the organization holds on behalf of other entities (e.g., personally identifiable information), and exfiltrate that data. In addition, insider attacks and erroneous user procedures can remove information from the system that is in violation of the organizational policies. Tainting approaches can range from passive to active. A passive tainting approach can be as simple as adding false email names and addresses to an internal database. If the organization receives email at one of the false email addresses, it knows that the database has been compromised. Moreover, the organization knows that the email was sent by an unauthorized entity, so any packets it includes potentially contain malicious code, and that the unauthorized entity may have potentially obtained a copy of the database. Another tainting approach can include embedding false data or steganographic data in files to enable the data to be found via open-source analysis. Finally, an active\n[...]\n\n[T1189] Drive-by Compromise (MITRE ATT&CK Enterprise, initial-access)\nAdversaries may gain access to a system through a user visiting a website over the normal course of browsing. Multiple ways of delivering exploit code to a browser exist (i.e., Drive-by Target), including:\n[...]\n* A legitimate website is compromised, allowing adversaries to inject malicious code\n* Script files served to a legitimate website from a publicly writeable cloud storage bucket are modified by an adversary\n[...]\nTypical drive-by compromise process:\n\n1. A user visits a website that is used to host the adversary controlled content.\n2. Scripts automatically execute, typically searching versions of the browser and plugins for a potentially vulnerable version. The user may be required to assist in this process by enabling scripting, notifications, or active website components and ignoring warning dialog boxes.\n[...]\n3. Upon finding a vulnerable version, exploit code is delivered to the browser.\n4. If exploitation is successful, the adversary will gain code execution on the user's system unless other protections are in place. In some cases, a second visit to the website after the initial scan is required before exploit code is delivered.\n[...]\n\n[T1190] Exploit Public-Facing Application (MITRE ATT&CK Enterprise, initial-access)\n[...]\nExploited applications are often websites/web servers, but can also include databases (like SQL), standard services (like SMB or SSH), network device administration and management protocols (like SNMP and Smart Install), and any other system with Internet-accessible open sockets. On ESXi infrastructure, adversaries may exploit exposed OpenSLP services; they may alternatively exploit exposed VMware vCenter servers. Depending on the flaw being exploited, this may also involve Exploitation for Stealth or Exploitation for Client Execution.\n[...]\nIf an application is hosted on cloud-based infrastructure and/or is containerized, then exploiting it may lead to compromise of the underlying instance or container. This can allow an adversary a path to access the cloud or container APIs (e.g., via the Cloud Instance Metadata API), exploit container host access via Escape to Host, or take advantage of weak identity and access management policies.\n[...]\nAdversaries may also exploit edge network infrastructure and related appliances, specifically targeting devices that do not support robust host-based defenses.\n\nFor websites and databases, the OWASP top 10 and CWE top 25 highlight the most common web-based vulnerabilities.\n\n[AC-23] Data Mining Protection (NIST SP 800-53 rev5 - catalogue de controles, AC Access Control)\n[...]\nEO 13587 requires the establishment of an insider threat program for deterring, detecting, and mitigating insider threats, including the safeguarding of sensitive information from exploitation, compromise, or other unauthorized disclosure. Data mining protection requires organizations to identify appropriate techniques to prevent and detect unnecessary or unauthorized data mining. Data mining can be used by an insider to collect organizational information for the purpose of exfiltration.",
+   "duree_decoupe": 8.975894500000322,
+   "duree_recherche": 0.0801565000001574,
+   "duree_generation": 39.146566399999756,
+   "relance": {
+    "reponse": "En cas d'exfiltration de données à caractère personnel via une application web vulnérable, les obligations suivantes s'appliquent selon le RGPD :\n\n1. **Notification de la violation de données** :\n   - Bien que l'extrait [RGPD art. 39] mentionne les missions du délégué à la protection des données (DPO), il ne traite pas directement de la notification obligatoire en cas de violation. Cependant, l'article 33 du RGPD impose au responsable du traitement d'informer l'autorité de contrôle compétente \"sans délai excessif\" et, selon le cas, les personnes concernées si la violation est susceptible d'engendrer un risque pour leurs droits et libertés.\n   - *Les extraits fournis ne couvrent pas ce point* concernant les détails de la procédure ou les délais précis pour cette notification.\n\n2. **Droit à l'effacement (droit à l'oubli)** :\n   - L'extrait [RGPD art. 17] précise que la personne concernée peut demander l'effacement des données si elles ne sont plus nécessaires au regard de leur finalité, si le traitement est illicite, ou pour d'autres motifs légaux.\n   - Le responsable du traitement doit prendre des mesures raisonnables (y compris techniques) pour informer les autres responsables traitant ces données de la demande d'effacement.\n\n3. **Obligations générales du responsable du traitement** :\n   - L'extrait [RGPD art. 28] souligne que le sous-traitant doit veiller à ce que les personnes autorisées à traiter les données respectent la confidentialité ou soient soumises à une obligation légale de secret.\n   - En cas d'exfiltration, cela implique de vérifier si des sous-traitants ont été impliqués et d'assurer leur conformité aux obligations de protection des données.\n\n4. **Mesures techniques pour détecter l'exfiltration** :\n   - L'extrait [SI-20] (NIST SP 800-53) mentionne des approches comme le *tainting* (marquage des données) pour détecter si des informations ont été exfiltrées, bien que cela ne soit pas spécifique au RGPD.\n\n**Les extraits fournis ne couvrent pas** :\n- Les détails sur la **communication aux personnes concernées** (article 34 du RGPD), notamment les conditions et délais.\n- Les **mesures de remédiation** spécifiques (ex : renforcement des contrôles d'accès, audit des vulnérabilités).\n- Les **obligations liées à l'analyse d'impact** (article 35) si la violation nécessite une évaluation des risques.\n\nPour répondre pleinement à la question, il faudrait consulter les articles 28 (obligations du sous-traitant), 31 (registre des activités de traitement) et 42 (codes de conduite) du RGPD, ainsi que les lignes directrices de l'Autorité européenne de protection des données (AEPD).",
+    "verification": {
+     "fourni": [
+      "RGPD art. 39",
+      "RGPD art. 17",
+      "RGPD art. 28",
+      "SI-20"
+     ],
+     "renvoi": [
+      "RGPD art. 35"
+     ],
+     "point": [],
+     "hors_extraits": [
+      "RGPD art. 33",
+      "RGPD art. 34",
+      "RGPD art. 31",
+      "RGPD art. 42"
+     ],
+     "inconnu": [],
+     "hors_corpus": [],
+     "points": {}
+    },
+    "usage": {
+     "prompt_tokens": 3368,
+     "completion_tokens": 638,
+     "total_tokens": 4006,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "fin": "stop",
+    "abandon": null
+   },
+   "alerte": false,
+   "duree_relance": 14.141307099999722,
+   "id": "Q31",
+   "categorie": "transverse",
+   "attendues_fournies": 1,
+   "attendues_citees": 0,
+   "n_attendues": 3
+  }
+ ]
+}

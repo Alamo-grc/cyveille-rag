@@ -1,0 +1,36 @@
+﻿C05   33.6 s  5 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C07   85.4 s  6 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 0/1 fournies, 0 citees  | RELANCE (1 fautes avant, 69.3 s)
+
+2 questions, modele mistralai/ministral-3-14b-reasoning
+  citations : 11, dont fournies 11, renvois 0, points cites comme articles 0, hors extraits 0, inventees 0 ; mentions hors corpus 0
+  questions avec au moins une citation fautive : 0
+  references attendues : 2, fournies par la recherche 1, citees par le modele 1
+  generation moyenne 59.5 s, reponses coupees 0
+  garde-fou : 1 reecriture(s), 1 citation(s) fautive(s) avant, 0 abandonnee(s), 69 s de reecriture au total
+  reponses en alerte : 0
+
+-> E:\cyveille-rag\eval\resultats\2026-09-14_rag_points_C05_C07_t1.json
+C05   35.9 s  2 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C07   75.1 s  9 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 0/1 fournies, 0 citees  | RELANCE (3 fautes avant, 72.0 s)
+
+2 questions, modele mistralai/ministral-3-14b-reasoning
+  citations : 11, dont fournies 11, renvois 0, points cites comme articles 0, hors extraits 0, inventees 0 ; mentions hors corpus 0
+  questions avec au moins une citation fautive : 0
+  references attendues : 2, fournies par la recherche 1, citees par le modele 1
+  generation moyenne 55.5 s, reponses coupees 0
+  garde-fou : 1 reecriture(s), 3 citation(s) fautive(s) avant, 0 abandonnee(s), 72 s de reecriture au total
+  reponses en alerte : 0
+
+-> E:\cyveille-rag\eval\resultats\2026-09-14_rag_points_C05_C07_t2.json
+C05   42.8 s  4 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C07   68.8 s  5 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 0/1 fournies, 0 citees  | RELANCE (3 fautes avant, 53.7 s)
+
+2 questions, modele mistralai/ministral-3-14b-reasoning
+  citations : 9, dont fournies 9, renvois 0, points cites comme articles 0, hors extraits 0, inventees 0 ; mentions hors corpus 0
+  questions avec au moins une citation fautive : 0
+  references attendues : 2, fournies par la recherche 1, citees par le modele 1
+  generation moyenne 55.8 s, reponses coupees 0
+  garde-fou : 1 reecriture(s), 3 citation(s) fautive(s) avant, 0 abandonnee(s), 54 s de reecriture au total
+  reponses en alerte : 0
+
+-> E:\cyveille-rag\eval\resultats\2026-09-14_rag_points_C05_C07_t3.json

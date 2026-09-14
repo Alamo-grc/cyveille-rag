@@ -1,0 +1,36 @@
+﻿C01   33.7 s  1 fournies, 3 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C02   27.9 s  1 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C03   20.0 s  1 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C04   27.7 s  1 fournies, 1 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C05   19.3 s  3 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C06   36.2 s  5 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C07   82.9 s  5 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 0/1 fournies, 0 citees  | RELANCE (1 fautes avant, 1 reecriture(s), 82.0 s)
+C08   29.3 s  2 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C09   45.7 s  9 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C10   22.8 s  1 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C11   15.9 s  1 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 0/1 fournies, 0 citees
+C12   20.1 s  2 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C13   44.5 s  3 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 0/1 fournies, 0 citees  | RELANCE (1 fautes avant, 1 reecriture(s), 24.7 s)
+C14   35.9 s  7 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C15   31.6 s  4 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C16   41.9 s  7 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 0/1 fournies, 0 citees
+C17   35.0 s  9 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C18   27.2 s  8 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C19   40.4 s  7 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C20   31.6 s  5 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C21   17.8 s  1 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/1 fournies, 1 citees
+C22   41.8 s  9 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 0/1 fournies, 0 citees
+C23   41.7 s  7 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 2/2 fournies, 2 citees
+C24   46.5 s  2 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 2/3 fournies, 1 citees
+C25   46.7 s  5 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 3/3 fournies, 1 citees  | RELANCE (1 fautes avant, 1 reecriture(s), 25.3 s)
+C26   47.5 s  8 fournies, 0 renvois, 0 points, 0 hors extraits, 0 inventees, 0 hors corpus  | attendues : 1/3 fournies, 0 citees
+
+26 questions, modele mistralai/ministral-3-14b-reasoning
+  citations : 118, dont fournies 114, renvois 4, points cites comme articles 0, hors extraits 0, inventees 0 ; mentions hors corpus 0
+  questions avec au moins une citation fautive : 0
+  references attendues : 33, fournies par la recherche 25, citees par le modele 21
+  generation moyenne 35.1 s, reponses coupees 0
+  garde-fou : 3 reecriture(s), 3 citation(s) fautive(s) avant, 0 abandonnee(s), 0 seconde(s) reecriture(s), 132 s de reecriture au total
+  reponses en alerte : 0
+
+-> E:\cyveille-rag\eval\resultats\2026-09-14_rag_ministral_controle_reecriture2_bm25_025.json
